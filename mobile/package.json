@@ -1,0 +1,27 @@
+{
+  "name": "duo-arena",
+  "version": "1.0.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "lint": "eslint src --ext .ts,.tsx"
+  },
+  "dependencies": {
+    "expo": "^53.0.0",
+    "firebase": "^11.0.0",
+    "nanoid": "^5.0.7",
+    "react": "^19.0.0",
+    "react-native": "^0.79.0",
+    "zustand": "^5.0.5"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.29.0",
+    "@typescript-eslint/parser": "^8.29.0",
+    "eslint": "^9.23.0",
+    "typescript": "^5.8.3"
+  }
+}
